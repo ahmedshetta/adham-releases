@@ -4,8 +4,8 @@
 
 **Adham** is a calm, small widget that sits on your Windows desktop and shows the
 prayer times for your city: the next prayer with a countdown, today's five prayers,
-sunrise, and the Hijri date. It is designed to be easy on the eyes and to stay out
-of your way.
+sunrise, and the Hijri date. It is light, quiet and easy on the eyes: it rests calmly
+on your desktop and only speaks up when it is time to pray.
 
 <p align="center"><img src="docs/showcase.png" width="760" alt="Adham in different moments: next prayer, prayer time, sunrise and sunset scenes, light theme, Arabic"></p>
 
