@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icon.png" width="112" alt="Adham icon: a boy in a white kufi"></p>
+
 # Adham — prayer times on your Windows desktop
 
 <p align="center"><img src="docs/widget.png" width="380" alt="The Adham widget showing the next prayer"></p>
